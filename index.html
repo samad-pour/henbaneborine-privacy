@@ -22,65 +22,61 @@ a{overflow-wrap:anywhere;text-underline-offset:4px}a:focus-visible{outline:3px s
 @media(max-width:620px){.bar{flex-direction:column;gap:10px}article{margin-top:24px}}
 @media print{nav{display:none}header,body{background:white;color:black}}
 
-[hidden]{display:none!important}.menu{margin-top:22px;gap:clamp(4px,3vw,26px);border-bottom:1px solid var(--line)}
-.menu a{font-weight:600;color:var(--soft);border-radius:0;border-bottom:3px solid transparent;padding:10px 3px}
-.menu a:hover,.menu a[aria-current=page]{color:var(--wine);background:transparent;border-color:#c39145}
-article{margin-top:30px;scroll-margin-top:185px}
-article[lang=ckb] .lead{font-size:1.08em}
-.mail{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:10px 14px;margin-top:12px;font-size:1rem;max-width:100%}
+
+[hidden]{display:none!important}
+html{scroll-padding-top:18px}
+h2 a{color:inherit;text-decoration:none}
+h2 a::after{content:"";display:inline-block;width:.78em;height:.78em;margin-inline-start:.45em;background:currentColor;opacity:.68;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2'/%3E%3C/svg%3E") center/contain no-repeat}
+h2 a:hover{text-decoration:underline}
+section:focus{outline:none}section:target,section.active{border-top-color:#bd8b43;background:rgba(204,153,73,.11);box-shadow:0 0 0 10px rgba(204,153,73,.11);border-radius:6px}
+section p+p{margin-top:.7em}footer{border-top:1px solid var(--line);padding-top:20px}
 </style>
 <header><div class="bar"><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 12Q13 6 3 8v23q10-2 17 3 7-5 17-3V8q-10-2-17 4v22M8 15l7 2m-7 4 7 2m10-6 7-2m-7 8 7-2"/></svg>Henbane Borîne</div><nav id="langs" aria-label="Languages"><a lang="ckb" href="#ckb">کوردی</a><a lang="en" href="#en">English</a><a lang="de" href="#de">Deutsch</a></nav></div></header>
 <main>
-<nav class="menu" lang="ckb" dir="rtl" aria-label="Henbane Borîne"><a href="#privacy">تایبەتمەندی</a><a href="#support">پشتیوانی</a><a href="#contact">پەیوەندی</a></nav>
-<span id="ckb"></span><article id="privacy" lang="ckb" dir="rtl"><h1>سیاسەتی تایبەتمەندی</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">٣٠ی کانوونی یەکەمی ٢٠٢٦</time></small><p class="lead">فەرهەنگی هەنبانە بۆرینە لەسەر ئایفۆن و ئەندرۆید بەبێ ئینتەرنێت کار دەکات. بۆ بەکارهێنانی پێویستت بە هەژمار نییە. ئەپەکە زانیاریی کەسی بۆ گەشەپێدەر نانێرێت.</p>
-<section><h2>گەڕان و هەڵگرتنی زانیاری</h2><p>گەڕان لەسەر ئامێرەکەت ئەنجام دەدرێت. ئەپەکە وشە دڵخوازەکانت، مێژووی وشە بینراوەکان، ڕێکخستنەکان و شوێنی خوێندنەوەت لە پێشەکییەکاندا لەسەر ئامێرەکەت هەڵدەگرێت. ئەپەکە ڕیکلام، بەدواداچوون یان ئامرازی شیکردنەوەی بەکارهێنانی تێدا نییە.</p></section>
-<section><h2>سڕینەوە و پاشەکەوت</h2><p>دەتوانیت وشە لە دڵخوازەکان لاببەیت و مێژووی وشەکان یەک بە یەک یان بە تەواوی بسڕیتەوە. زانیارییە ناوخۆییەکان تا دەیانسڕیتەوە یان ئەپەکە لەگەڵ داتاکانی دەسڕیتەوە، دەمێننەوە. بەپێی ڕێکخستنەکانی ئامێرەکەت، لەوانەیە نوسخەیەکی پاشەکەوت لە iCloud یان لای Google بمێنێتەوە. دەتوانیت لە ڕێکخستنەکانی هەژمارەکەتدا بەڕێوەی ببەیت.</p></section>
-<section><h2>کۆپیکردن و هاوبەشکردن</h2><p>کاتێک دەقێک کۆپی دەکەیت، دەچێتە ناو کلیپبۆردی ئامێرەکەت. کاتێک هاوبەشی دەکەیت، ئەو ئەپەی هەڵیدەبژێریت دەقەکە وەردەگرێت و بەپێی سیاسەتی تایبەتمەندیی خۆی مامەڵەی لەگەڵ دەکات.</p></section>
-<section><h2>سەردانی ئەم پەڕەیە</h2><p>ئەم پەڕەیە لەسەر GitHub Pages دانراوە. کاتێک سەردانی دەکەیت، GitHub بۆ مەبەستی ئاسایش ناونیشانی IPی تۆ تۆمار دەکات. بۆ زانیاریی زیاتر بڕوانە <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>.</p></section>
-<section><h2>پەیوەندی</h2><p>بۆ پرسیارەکانی تایبەتمەندی، دەتوانیت ئیمەیڵ بۆ <bdi>besam</bdi> بنێریت. ناونیشانی ئیمەیڵ و ناوەڕۆکی نامەکەت بۆ وەڵامدانەوە بەکاردەهێنین و تەنها تا کاتی پێویست بۆ چارەسەرکردنی داواکارییەکەت دەیانهێڵینەوە.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
-</article>
-<article lang="ckb" dir="rtl" id="support"><h1>پشتیوانیی هەنبانە بۆرینە</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">ئەگەر لە بەکارهێنانی ئەپەکەدا کێشەیەکت هەیە یان هەڵەیەکت لە فەرهەنگەکەدا بینیوە، دەتوانیت ئیمەیڵمان بۆ بنێریت.</p><section><h2>ئیمەیڵ</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Support">samad.pour.dev@gmail.com</a></section><section><h2>کێشەی تەکنیکی</h2><p>ناوی ئامێرەکەت، وەشانی سیستەم و وەشانی ئەپەکە بنووسە. بە کورتی باس بکە چیت کرد و چی ڕوویدا.</p></section><section><h2>ڕاپۆرتکردنی هەڵە</h2><p>وشەکە و ژمارەی ماناکە بنووسە. ئەگەر پێشنیارێکت بۆ چاککردنەوەکە هەیە، بۆمان بنێرە.</p></section></article>
-<article lang="ckb" dir="rtl" id="contact"><h1>پەیوەندی</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">بۆ پرسیار، پێشنیار یان داواکارییەکانی تایبەتمەندی، بە ئیمەیڵ پەیوەندی بە گەشەپێدەری ئەپەکە، <bdi>besam</bdi>، بکە.</p><section><h2>ئیمەیڵ</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Contact">samad.pour.dev@gmail.com</a></section></article>
-<nav class="menu" lang="en" dir="ltr" aria-label="Henbane Borîne"><a href="#privacy-en">Privacy</a><a href="#support-en">Support</a><a href="#contact-en">Contact</a></nav>
-<span id="en"></span><article id="privacy-en" lang="en" dir="ltr"><h1>Privacy Policy</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">30 December 2026</time></small><p class="lead">Henbane Borîne is an offline dictionary for iOS and Android. You can use it without an account. The app sends no personal data to the developer.</p>
-<section><h2>Searches and local storage</h2><p>Searches run on your device. The app stores your favourites, recently viewed words, settings and reading position in the introductions locally. It uses no advertising, tracking or analytics.</p></section>
-<section><h2>Deletion and backups</h2><p>You can remove favourites and clear individual history items or your entire history. Local data stays on your device until you remove it or delete the app and its data. Depending on your device settings, personal app data may also be included in iCloud or Google backups. Backup copies can remain after deletion. You can manage them in your account settings.</p></section>
-<section><h2>Copying and sharing</h2><p>Copying puts the selected text on your system clipboard. If you share text, the app you choose receives it and handles it under its own privacy policy.</p></section>
-<section><h2>Visiting this page</h2><p>GitHub Pages hosts this policy. When you visit the web page, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>.</p></section>
-<section><h2>Privacy enquiries</h2><p>Contact besam by email. We use your email address and message to respond and keep them only as long as needed to handle your request.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
-</article>
-<article lang="en" dir="ltr" id="support-en"><h1>Henbane Borîne support</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">Need help with the app or found a mistake in the dictionary? Email besam using the address below.</p><section><h2>Email</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Support">samad.pour.dev@gmail.com</a></section><section><h2>Technical issues</h2><p>Include your device model, operating system and app version. Briefly describe what you did and what happened.</p></section><section><h2>Dictionary corrections</h2><p>Tell us the headword and the meaning number, if available. You can also suggest a correction.</p></section></article>
-<article lang="en" dir="ltr" id="contact-en"><h1>Contact</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">For general questions, suggestions or privacy enquiries, contact besam, the developer of Henbane Borîne.</p><section><h2>Email</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Contact">samad.pour.dev@gmail.com</a></section></article>
-<nav class="menu" lang="de" dir="ltr" aria-label="Henbane Borîne"><a href="#privacy-de">Datenschutz</a><a href="#support-de">Support</a><a href="#contact-de">Kontakt</a></nav>
-<span id="de"></span><article id="privacy-de" lang="de" dir="ltr"><h1>Datenschutzerklärung</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">30. Dezember 2026</time></small><p class="lead">Henbane Borîne ist ein Offline-Wörterbuch für iOS und Android. Du kannst es ohne Konto nutzen. Die App sendet keine personenbezogenen Daten an den Entwickler.</p>
-<section><h2>Suche und lokale Speicherung</h2><p>Suchanfragen werden auf deinem Gerät verarbeitet. Die App speichert dort deine Favoriten, zuletzt angesehenen Wörter, Einstellungen und die Leseposition in den Einleitungen. Sie enthält keine Werbung, kein Tracking und keine Nutzungsanalyse.</p></section>
-<section><h2>Löschen und Sicherungen</h2><p>Du kannst Favoriten entfernen und einzelne Einträge oder den gesamten Verlauf löschen. Lokale Daten bleiben gespeichert, bis du sie entfernst oder die App samt Daten löschst. Je nach Geräteeinstellungen können persönliche App-Daten auch in Sicherungen bei iCloud oder Google enthalten sein. Diese Kopien können nach dem Löschen erhalten bleiben. Du verwaltest sie in deinen Kontoeinstellungen.</p></section>
-<section><h2>Kopieren und Teilen</h2><p>Beim Kopieren gelangt der ausgewählte Text in die Zwischenablage deines Geräts. Wenn du Text teilst, erhält ihn die von dir gewählte App. Für die weitere Verarbeitung gilt deren Datenschutzerklärung.</p></section>
-<section><h2>Besuch dieser Webseite</h2><p>Diese Seite wird über GitHub Pages bereitgestellt. Beim Aufruf protokolliert GitHub deine IP-Adresse zu Sicherheitszwecken. Weitere Informationen findest du in der Datenschutzerklärung von GitHub (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>).</p></section>
-<section><h2>Kontakt zum Datenschutz</h2><p>Du erreichst besam per E-Mail. Wir verwenden deine E-Mail-Adresse und deine Nachricht zur Beantwortung und bewahren sie nur so lange auf, wie es für die Bearbeitung deiner Anfrage nötig ist.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
-</article>
-<article lang="de" dir="ltr" id="support-de"><h1>Hilfe zu Henbane Borîne</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">Du brauchst Hilfe mit der App oder hast einen Fehler im Wörterbuch gefunden? Schreib besam eine E-Mail.</p><section><h2>E-Mail</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Support">samad.pour.dev@gmail.com</a></section><section><h2>Technische Probleme</h2><p>Nenne das Gerätemodell, die Version des Betriebssystems und die App-Version. Beschreibe kurz, was du gemacht hast und was passiert ist.</p></section><section><h2>Fehler im Wörterbuch</h2><p>Nenne das Stichwort und, falls vorhanden, die Nummer der Bedeutung. Du kannst auch gleich eine Korrektur vorschlagen.</p></section></article>
-<article lang="de" dir="ltr" id="contact-de"><h1>Kontakt</h1><small dir="ltr">Henbane Borîne · besam</small><p class="lead">Bei Fragen, Anregungen oder Anliegen zum Datenschutz erreichst du besam, den Entwickler von Henbane Borîne, per E-Mail.</p><section><h2>E-Mail</h2><a class="mail" dir="ltr" href="mailto:samad.pour.dev@gmail.com?subject=Henbane%20Borine%20-%20Contact">samad.pour.dev@gmail.com</a></section></article>
+<article id="privacy" lang="ckb" dir="rtl"><h1>سیاسەتی تایبەتمەندی</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">٣٠ی کانوونی یەکەمی ٢٠٢٦</time></small><p class="lead">فەرهەنگی هەنبانە بۆرینە لەسەر ئایفۆن و ئەندرۆید بەبێ ئینتەرنێت کار دەکات. بۆ بەکارهێنانی پێویستت بە هەژمار نییە. ئەپەکە زانیاریی کەسی بۆ گەشەپێدەر نانێرێت.</p>
+<section id="storage" tabindex="-1"><h2><a href="#storage">گەڕان و هەڵگرتنی زانیاری</a></h2><p>گەڕان لەسەر ئامێرەکەت ئەنجام دەدرێت. ئەپەکە وشە دڵخوازەکانت، مێژووی وشە بینراوەکان، ڕێکخستنەکان و شوێنی خوێندنەوەت لە پێشەکییەکاندا لەسەر ئامێرەکەت هەڵدەگرێت. ئەپەکە ڕیکلام، بەدواداچوون یان ئامرازی شیکردنەوەی بەکارهێنانی تێدا نییە.</p></section>
+<section id="backups" tabindex="-1"><h2><a href="#backups">سڕینەوە و پاشەکەوت</a></h2><p>دەتوانیت وشە لە دڵخوازەکان لاببەیت و مێژووی وشەکان یەک بە یەک یان بە تەواوی بسڕیتەوە. زانیارییە ناوخۆییەکان تا دەیانسڕیتەوە یان ئەپەکە لەگەڵ داتاکانی دەسڕیتەوە، دەمێننەوە. بەپێی ڕێکخستنەکانی ئامێرەکەت، لەوانەیە نوسخەیەکی پاشەکەوت لە iCloud یان لای Google بمێنێتەوە. دەتوانیت لە ڕێکخستنەکانی هەژمارەکەتدا بەڕێوەی ببەیت.</p></section>
+<section id="sharing" tabindex="-1"><h2><a href="#sharing">کۆپیکردن و هاوبەشکردن</a></h2><p>کاتێک دەقێک کۆپی دەکەیت، دەچێتە ناو کلیپبۆردی ئامێرەکەت. کاتێک هاوبەشی دەکەیت، ئەو ئەپەی هەڵیدەبژێریت دەقەکە وەردەگرێت و بەپێی سیاسەتی تایبەتمەندیی خۆی مامەڵەی لەگەڵ دەکات.</p></section>
+<section id="website" tabindex="-1"><h2><a href="#website">سەردانی ئەم پەڕەیە</a></h2><p>ئەم پەڕەیە لەسەر GitHub Pages دانراوە. کاتێک سەردانی دەکەیت، GitHub بۆ مەبەستی ئاسایش ناونیشانی IPی تۆ تۆمار دەکات. بۆ زانیاریی زیاتر بڕوانە <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>.</p></section>
+<section id="privacy-enquiries" tabindex="-1"><span id="support"></span><span id="contact"></span><h2><a href="#privacy-enquiries">پەیوەندی</a></h2><p>بۆ پرسیارەکانی تایبەتمەندی، یارمەتیی تەکنیکی یان ڕاپۆرتکردنی هەڵەیەکی فەرهەنگەکە، ئیمەیڵ بۆ <bdi>besam</bdi> بنێرە. ناونیشانی ئیمەیڵ و ناوەڕۆکی نامەکەت بۆ وەڵامدانەوە بەکاردەهێنین و تەنها تا کاتی پێویست بۆ چارەسەرکردنی داواکارییەکەت دەیانهێڵینەوە.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
+<footer><a href="#privacy">گەڕانەوە بۆ سەرەتا</a></footer></article>
+<article id="privacy-en" lang="en" dir="ltr"><h1>Privacy Policy</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">30 December 2026</time></small><p class="lead">Henbane Borîne is an offline dictionary for iOS and Android. You can use it without an account. The app sends no personal data to the developer.</p>
+<section id="storage-en" tabindex="-1"><h2><a href="#storage-en">Searches and local storage</a></h2><p>Searches run on your device. The app stores your favourites, recently viewed words, settings and reading position in the introductions locally. It uses no advertising, tracking or analytics.</p></section>
+<section id="backups-en" tabindex="-1"><h2><a href="#backups-en">Deletion and backups</a></h2><p>You can remove favourites and clear individual history items or your entire history. Local data stays on your device until you remove it or delete the app and its data. Depending on your device settings, personal app data may also be included in iCloud or Google backups. Backup copies can remain after deletion. You can manage them in your account settings.</p></section>
+<section id="sharing-en" tabindex="-1"><h2><a href="#sharing-en">Copying and sharing</a></h2><p>Copying puts the selected text on your system clipboard. If you share text, the app you choose receives it and handles it under its own privacy policy.</p></section>
+<section id="website-en" tabindex="-1"><h2><a href="#website-en">Visiting this page</a></h2><p>GitHub Pages hosts this policy. When you visit the web page, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>.</p></section>
+<section id="privacy-enquiries-en" tabindex="-1"><span id="support-en"></span><span id="contact-en"></span><h2><a href="#privacy-enquiries-en">Privacy enquiries</a></h2><p>For privacy questions, app support or dictionary corrections, email besam. We use your email address and message to respond and keep them only as long as needed to handle your request.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
+<footer><a href="#privacy-en">Back to top</a></footer></article>
+<article id="privacy-de" lang="de" dir="ltr"><h1>Datenschutzerklärung</h1><small><bdi>besam</bdi> · <time datetime="2026-12-30">30. Dezember 2026</time></small><p class="lead">Henbane Borîne ist ein Offline-Wörterbuch für iOS und Android. Du kannst es ohne Konto nutzen. Die App sendet keine personenbezogenen Daten an den Entwickler.</p>
+<section id="storage-de" tabindex="-1"><h2><a href="#storage-de">Suche und lokale Speicherung</a></h2><p>Suchanfragen werden auf deinem Gerät verarbeitet. Die App speichert dort deine Favoriten, zuletzt angesehenen Wörter, Einstellungen und die Leseposition in den Einleitungen. Sie enthält keine Werbung, kein Tracking und keine Nutzungsanalyse.</p></section>
+<section id="backups-de" tabindex="-1"><h2><a href="#backups-de">Löschen und Sicherungen</a></h2><p>Du kannst Favoriten entfernen und einzelne Einträge oder den gesamten Verlauf löschen. Lokale Daten bleiben gespeichert, bis du sie entfernst oder die App samt Daten löschst. Je nach Geräteeinstellungen können persönliche App-Daten auch in Sicherungen bei iCloud oder Google enthalten sein. Diese Kopien können nach dem Löschen erhalten bleiben. Du verwaltest sie in deinen Kontoeinstellungen.</p></section>
+<section id="sharing-de" tabindex="-1"><h2><a href="#sharing-de">Kopieren und Teilen</a></h2><p>Beim Kopieren gelangt der ausgewählte Text in die Zwischenablage deines Geräts. Wenn du Text teilst, erhält ihn die von dir gewählte App. Für die weitere Verarbeitung gilt deren Datenschutzerklärung.</p></section>
+<section id="website-de" tabindex="-1"><h2><a href="#website-de">Besuch dieser Webseite</a></h2><p>Diese Seite wird über GitHub Pages bereitgestellt. Beim Aufruf protokolliert GitHub deine IP-Adresse zu Sicherheitszwecken. Weitere Informationen findest du in der Datenschutzerklärung von GitHub (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" dir="ltr">GitHub Privacy Statement</a>).</p></section>
+<section id="privacy-enquiries-de" tabindex="-1"><span id="support-de"></span><span id="contact-de"></span><h2><a href="#privacy-enquiries-de">Kontakt zum Datenschutz</a></h2><p>Bei Fragen zum Datenschutz, technischen Problemen oder Korrekturen am Wörterbuch erreichst du besam per E-Mail. Wir verwenden deine E-Mail-Adresse und deine Nachricht zur Beantwortung und bewahren sie nur so lange auf, wie es für die Bearbeitung deiner Anfrage nötig ist.<br><a dir="ltr" href="mailto:samad.pour.dev@gmail.com">samad.pour.dev@gmail.com</a></p></section>
+<footer><a href="#privacy-de">Nach oben</a></footer></article>
 </main>
 <script>
 function show(){
- const code=location.hash.slice(1);
- const pages=Array.from(document.querySelectorAll('article'));
- const page=pages.find(a=>a.id===code)||pages.find(a=>a.lang===code)||pages[0];
- const topic=page.id.split('-')[0];
- document.documentElement.lang=page.lang;
+ const raw=location.hash.slice(1);
+ const lang=raw.match(/(?:^|-)(en|de)$/)?.[1] || 'ckb';
+ const suffix=lang==='ckb'?'':'-'+lang;
+ let key=raw.replace(/-(en|de)$/,'');
+ if(key==='contact'||key==='support') key='privacy-enquiries';
+ if(!['storage','backups','sharing','website','privacy-enquiries','support'].includes(key))key='privacy';
+ const page=document.getElementById('privacy'+suffix);
+ document.documentElement.lang=lang;
  document.documentElement.dir=page.dir;
- pages.forEach(a=>a.hidden=a!==page);
- document.querySelectorAll('.menu').forEach(m=>{
-   m.hidden=m.lang!==page.lang;
-   m.querySelectorAll('a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+page.id?'page':'false'));
- });
+ document.querySelectorAll('article').forEach(a=>a.hidden=a!==page);
  document.querySelectorAll('#langs a').forEach(a=>{
-   a.href='#'+topic+(a.lang==='ckb'?'':'-'+a.lang);
-   a.setAttribute('aria-current',a.lang===page.lang?'page':'false');
+  a.href='#'+key+(a.lang==='ckb'?'':'-'+a.lang);
+  a.setAttribute('aria-current',a.lang===lang?'page':'false');
  });
  document.title=page.querySelector('h1').textContent+' · Henbane Borîne';
- window.scrollTo(0,0);
+ const dest=document.getElementById(key+suffix);
+ document.querySelectorAll('section').forEach(sec=>sec.classList.toggle('active',sec===dest));
+ if(key==='privacy')window.scrollTo(0,0);
+ else {dest.focus({preventScroll:true});dest.scrollIntoView({block:'start'});}
 }
 show();window.addEventListener('hashchange',show);
+window.addEventListener('load',show);
 </script></html>
